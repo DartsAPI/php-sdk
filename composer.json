@@ -1,0 +1,44 @@
+{
+    "name": "dartsapi/php-sdk",
+    "description": "Official PHP client for the Darts API: darts results since 1994, three-dart averages, 180s, checkouts, player statistics, head to head, ratings, the Order of Merit, fixtures and live scores.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "darts",
+        "darts api",
+        "darts data",
+        "darts results",
+        "darts statistics",
+        "order of merit",
+        "live scores",
+        "head to head",
+        "sports data",
+        "sports api",
+        "sdk"
+    ],
+    "homepage": "https://dartsapi.com",
+    "support": {
+        "docs": "https://dartsapi.com/documentation",
+        "issues": "https://github.com/DartsAPI/php-sdk/issues",
+        "source": "https://github.com/DartsAPI/php-sdk"
+    },
+    "authors": [
+        {
+            "name": "Darts API",
+            "homepage": "https://dartsapi.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "DartsApi\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
