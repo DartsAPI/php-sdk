@@ -22,7 +22,7 @@ That runs on the free key.
 - [Install](#install)
 - [Quick start](#quick-start)
 - [What the free key opens](#what-the-free-key-opens)
-- [Recipes](#recipes): [find a player](#find-a-player) · [head to head](#head-to-head) · [averages, 180s and checkouts](#averages-180s-and-checkouts) · [the Order of Merit](#the-order-of-merit) · [fixtures and live scores](#fixtures-and-live-scores) · [on a web page](#on-a-web-page) · [keep a copy in sync](#keep-a-copy-in-sync)
+- [Recipes](#recipes): [find a player](#find-a-player) · [head to head](#head-to-head) · [averages, 180s and checkouts](#averages-180s-and-checkouts) · [the Order of Merit](#the-order-of-merit) · [fixtures and live scores](#fixtures-and-live-scores) · [keep an answer for a while](#keep-an-answer-for-a-while) · [keep a copy in sync](#keep-a-copy-in-sync)
 - [Every endpoint](#every-endpoint)
 - [Paging](#paging)
 - [Errors](#errors)
@@ -53,7 +53,7 @@ composer require dartsapi/php-sdk
 
 PHP 8.1 or newer with curl, which almost every host has. It uses nothing else.
 
-Without Composer, copy the `src` folder to your site and `require 'src/autoload.php';`.
+Without Composer, copy the `src` folder to your project and `require 'src/autoload.php';`.
 
 ## Quick start
 
@@ -156,9 +156,9 @@ echo count($live), " in play\n";
 $live->meta['freshness'] ?? null;            // when the scores were last read
 ```
 
-### On a web page
+### Keep an answer for a while
 
-Ask once, keep the answer for a while, and show every visitor the same copy. Your key stays on the server, and a busy page costs one call an hour:
+Ask once and keep the answer, so a page of your own costs one call an hour, however often you open it:
 
 ```php
 $file = __DIR__ . '/order-of-merit.json';
@@ -373,7 +373,7 @@ Any path can also be asked for directly: `$darts->get('/v1/players/{player_id}/f
 
 **How far back do results go?** To 1994 for matches, and to 1978 for world championships.
 
-**Does it work in WordPress and Laravel?** Yes. It is plain PHP with no other packages, so it fits any site. Keep the answers for a while, as [on a web page](#on-a-web-page) shows.
+**Does it work in Laravel and Symfony?** Yes. It is plain PHP with no other packages, so it fits any project.
 
 **Is there a Python, JavaScript or R version?** Yes: [Python](https://github.com/DartsAPI/python-sdk), [JavaScript](https://github.com/DartsAPI/javascript-sdk) and [R](https://github.com/DartsAPI/r-sdk).
 
